@@ -1,3 +1,5 @@
+![Jin Builds — Build smarter. Become AI-native.](assets/jinbuilds-banner.png)
+
 # Hi, I'm Jin.
 
 **Practical AI. Built for everyday work.**
