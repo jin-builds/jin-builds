@@ -8,8 +8,6 @@ Background in finance · Built and operated Lattice, an AI community of around *
 
 [Instagram — @jinbuilds.ai](https://www.instagram.com/jinbuilds.ai/) · [Explore projects](#selected-projects)
 
-![Jin Builds — Build smarter. Become AI-native.](assets/jinbuilds-banner.png)
-
 ## Selected projects
 
 | Project | What it does | Status |
@@ -32,3 +30,5 @@ Now I'm applying that experience to building AI products at the intersection of 
 I'm preparing free AI skills and workflow examples for public release. Follow along for hands-on AI experiments, product demos, and the tools behind them.
 
 [Follow Jin Builds on Instagram](https://www.instagram.com/jinbuilds.ai/)
+
+![Jin Builds — Build smarter. Become AI-native.](assets/jinbuilds-banner.png)
