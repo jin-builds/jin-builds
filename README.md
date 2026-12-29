@@ -17,6 +17,7 @@ Background in finance · Built and operated Lattice, an AI community of around *
 | **Work Automation Kit** | Practical prompts, skills, and guides for daily work. | Preparing for release |
 | **Creator Toolkit** | AI-assisted video production and editing workflows. | In development |
 | **Wealth Compass** | Financial planning tools for global professionals and expats. | In development |
+| **AI Journey** | A Chrome extension that transforms AI activity into an animated, visual journey for every prompt. | In development |
 | **Lattice** | AI news, curated resources, and a community of around 500 members. | Community project |
 
 ## My story
