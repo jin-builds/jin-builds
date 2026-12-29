@@ -2,49 +2,31 @@
 
 **Practical AI. Built for everyday work.**
 
-I'm a creator and builder with a background in finance, exploring how AI can transform the way we work, create, and build businesses.
+I test emerging AI tools and build practical skills, workflows, and products that help creators and professionals automate work and create more.
 
-I build practical AI tools, test emerging technologies, and share the workflows that actually make a difference.
+Background in finance · Built and operated Lattice, an AI community of around **500 members**.
 
-[Instagram — @jinbuilds.ai](https://www.instagram.com/jinbuilds.ai/)
+[Instagram — @jinbuilds.ai](https://www.instagram.com/jinbuilds.ai/) · [Explore projects](#selected-projects)
 
----
+## Selected projects
 
-## My Story
-
-My journey started in finance, where I developed an appreciation for systems, analytical thinking, and solving real-world problems.
-
-I went on to build and operate **Lattice**, an AI community of around 500 members focused on discovering, learning, and applying emerging AI technologies.
-
-Today, I'm building at the intersection of AI, business, finance, and the creator economy.
-
-My goal is simple: **make powerful AI tools accessible and genuinely useful in everyday life.**
-
-## Selected Projects
-
-| Project | Description | Status |
+| Project | What it does | Status |
 |---|---|---|
-| **Lattice** | AI community and curated resources for AI builders and enthusiasts. | Community project |
-| **Creator OS** | An AI-powered operating system for content creators. | In development |
-| **Wealth Compass** | Financial planning technology designed for global professionals and expats. | In development |
-| **AI Skills Library** | Reusable skills and workflows for Claude Code and Codex. | Coming soon |
-| **Work Automation Kit** | Practical AI workflows, prompts, and resources for everyday work. | Preparing for release |
-| **Creator Toolkit** | AI-assisted content creation and editing workflows. | In development |
+| **Creator OS** | AI-powered content planning, analytics, and creator workflows. | In development |
+| **AI Skills Library** | Reusable skills for Claude Code and Codex. | Coming soon |
+| **Work Automation Kit** | Practical prompts, skills, and guides for daily work. | Preparing for release |
+| **Creator Toolkit** | AI-assisted video production and editing workflows. | In development |
+| **Wealth Compass** | Financial planning tools for global professionals and expats. | In development |
+| **Lattice** | AI news, curated resources, and a community of around 500 members. | Community project |
 
-## What You'll Find Here
+## My story
 
-- Practical AI skills and tools
-- Reusable automation workflows
-- Experiments with AI agents
-- Creator tools and productivity systems
-- AI-powered product development
+Finance taught me to think in systems and solve practical problems. Building Lattice turned my interest in AI into a community of people learning and experimenting together.
 
-## Building in Public
+Now I'm applying that experience to building AI products at the intersection of business, finance, and the creator economy.
 
-I believe the best way to understand AI is to use it, experiment with it, and build something valuable with it.
+## Building in public
 
-This is where I share what I'm building, what I'm learning, and the resources behind my work.
+I'm preparing free AI skills and workflow examples for public release. Follow along for hands-on AI experiments, product demos, and the tools behind them.
 
-**Build smarter. Create more. Make AI work for you.**
-
-[Follow my journey on Instagram](https://www.instagram.com/jinbuilds.ai/)
+[Follow Jin Builds on Instagram](https://www.instagram.com/jinbuilds.ai/)
