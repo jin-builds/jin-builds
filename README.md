@@ -1,5 +1,3 @@
-![Jin Builds — Build smarter. Become AI-native.](assets/jinbuilds-banner.png)
-
 # Hi, I'm Jin.
 
 **Practical AI. Built for everyday work.**
@@ -9,6 +7,8 @@ I test emerging AI tools and build practical skills, workflows, and products tha
 Background in finance · Built and operated Lattice, an AI community of around **500 members**.
 
 [Instagram — @jinbuilds.ai](https://www.instagram.com/jinbuilds.ai/) · [Explore projects](#selected-projects)
+
+![Jin Builds — Build smarter. Become AI-native.](assets/jinbuilds-banner.png)
 
 ## Selected projects
 
